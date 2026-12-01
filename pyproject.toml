@@ -9,7 +9,7 @@ description = "Prompt injection that cannot act, by design: a dual-model agent w
 readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "Manish S" }]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = []
 
 [project.optional-dependencies]

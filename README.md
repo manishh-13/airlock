@@ -12,7 +12,7 @@ $ python -m airlock
 One-model agent hijacked: 3/3   Airlock hijacked: 0/3   Airlock tasks completed: 3/3
 ```
 
-No dependencies. Python 3.9+. Runs offline in under a second.
+No dependencies. Python 3.10+. Runs offline in under a second.
 
 ## How it works
 
