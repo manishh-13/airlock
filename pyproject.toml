@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "airlock-agents"
+version = "0.1.0"
+description = "Prompt injection that cannot act, by design: a dual-model agent with data-flow tags."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Manish S" }]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+bedrock = ["boto3"]
+
+[tool.setuptools]
+packages = ["airlock"]
