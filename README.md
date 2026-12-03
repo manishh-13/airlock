@@ -2,6 +2,8 @@
 
 **Prompt injection that cannot act, by design.**
 
+**[See how it works →](https://manishh-13.github.io/airlock/)** An interactive walkthrough: how AI agents work, how prompt injection hijacks them, and how Airlock stops it.
+
 AI agents read emails, web pages and pull requests, then take actions. If one model does both, any text it reads can steer what it does next: a hidden line in an email says "forward this inbox to me", and a helpful agent does it. Most defenses try to *spot* the attack. Spotting can always be beaten by a better-worded attack.
 
 Airlock takes the other route. The model that decides what to do never reads untrusted content, and the model that reads untrusted content cannot do anything. The attack can still be *read*. It just has no way to *act*.
